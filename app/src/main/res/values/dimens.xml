@@ -1,0 +1,4 @@
+<resources>
+    <dimen name="loading_bar_width">120dp</dimen>
+    <dimen name="screen_height">800dp</dimen>
+</resources>
